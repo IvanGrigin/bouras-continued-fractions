@@ -1,0 +1,52 @@
+# lake build from a fresh clone of commit 2d8fd12, 26 November 2026 (Lean 4.36.0, macOS arm64)
+== start 16:26:54
+2d8fd125e82cc48edc55ff57fcfadff1df6a6c29
+leanprover/lean4:v4.36.0
+== lake update 16:26:55
+✔ [54/61] Built Cache.Upload.Defs:c.o (92ms)
+✔ [55/61] Built Cache.Upload (236ms)
+✔ [57/61] Built Cache.Upload:c.o (74ms)
+✔ [58/61] Built Cache.Main (438ms)
+✔ [60/61] Built Cache.Main:c.o (423ms)
+✔ [61/61] Built cache:exe (2.7s)
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+Decompressing 4165 already-cached file(s)
+Attempting to download 4952 file(s) from leanprover-community/mathlib4 cache at https://cache.mathlib.org/mathlib4-master
+Still decompressing downloaded files...
+Decompressed 4952 file(s)
+Decompressed 4165 already-cached file(s)
+Completed successfully in 177425 ms!
+== cache get 16:31:32
+Current branch: HEAD
+Using cache from origin: (some leanprover-community/mathlib4)
+No files to download
+Already decompressed 9117 file(s)
+== lake build 16:31:47
+info: BourasCF.lean:1024:0: 'BourasCF.gcd_num_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BourasCF.lean:1025:0: 'BourasCF.cf_den' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BourasCF.lean:1026:0: 'BourasCF.one_or_prime' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BourasCF.lean:1027:0: 'BourasCF.A356360' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BourasCF.lean:1028:0: 'BourasCF.A363102' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BourasCF.lean:1029:0: 'BourasCF.A362086' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BourasCF.lean:1030:0: 'BourasCF.A356247' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BourasCF.lean:1031:0: 'BourasCF.A363102_occurrences' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: BourasCF.lean:1032:0: 'BourasCF.pell_unique' depends on axioms: [propext, Quot.sound]
+info: BourasCF.lean:1033:0: 'BourasCF.aSeq_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+⚠ [2053/2054] Ran BourasCF:irArts
+warning: BourasCF.lean: imports `Mathlib.Data.Rat.Lemmas` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Data.Nat.Factorial.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Data.Nat.Prime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.RingTheory.Coprime.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Algebra.Order.Field.Rat` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Algebra.Order.Field.Basic` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Tactic.Positivity` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Tactic.Ring` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Tactic.Linarith` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Tactic.LinearCombination` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Tactic.FieldSimp` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Tactic.NormNum` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+warning: BourasCF.lean: imports `Mathlib.Tactic.IntervalCases` from package `mathlib`, which is designed for use with the module system; consider adding `module` to the start of this file
+Build completed successfully (2054 jobs).
+== lake build exit: 0  16:32:05
+7.3G	.lake

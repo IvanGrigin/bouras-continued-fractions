@@ -94,7 +94,7 @@ A prime p divides some n² − 2 if and only if 2 is a square modulo p, that is 
 
 Not formalised: the descriptions through the greatest prime factor in Corollaries 2 and 3, the statement that the primes occurring in A363102 are exactly those congruent to ±1 modulo 8, and the list 7, 41, 239, … of primes occurring three times.
 
-The file was checked with `lake env lean BourasCF.lean` inside an existing project that has this Mathlib built; the output is in `lean/check.log`. `lean/lakefile.toml` and `lean/lean-toolchain` pin the same versions for a build from scratch, which was not run.
+To check it, run `lake exe cache get` and then `lake build` in the `lean` directory. This was done on a fresh clone of this repository: Lake fetched Mathlib at the pinned commit with its prebuilt cache and reported `Build completed successfully (2054 jobs)`; the log is in `lean/build.log`. `lean/lake-manifest.json` records the exact versions of all dependencies. `lean/check.log` is the output of an earlier check of the same file with `lake env lean`.
 
 ## Verification
 
